@@ -1,0 +1,53 @@
+import type { Locale } from './guide';
+
+export const bambooPaths = {
+  vi: '/lang-tre-phu-an/',
+  en: '/en/phu-an-bamboo-village/',
+} satisfies Record<Locale, string>;
+
+export const bambooText = {
+  vi: {
+    name: 'Làng tre Phú An',
+    title: 'Làng tre Phú An gần Đại Nam | Đường đi và cách tham quan',
+    description: 'Xem địa chỉ Làng tre Phú An, những gì có thể tìm hiểu ở khu bảo tồn và cách ghép chuyến đi với Đại Nam.',
+    category: 'Điểm tham quan gần Đại Nam',
+    intro: 'Làng tre Phú An là khu bảo tồn và bảo tàng sinh thái về tre Việt Nam. Đây là một điểm dừng riêng trên ĐT744, phù hợp nếu bạn muốn đi bộ và tìm hiểu về tre sau khi tham quan Đại Nam.',
+    address: '124 ĐT744, phường Phú An, TP.HCM',
+    mapLabel: 'Mở bản đồ làng tre',
+    routeLabel: 'Chỉ đường từ Đại Nam',
+    visitHeading: 'Xem gì ở làng tre?',
+    visit: 'Dành thời gian đi bộ qua khu tre ngoài trời. Đọc biển tên ở những bụi tre có bảng và thử so sánh hình dáng thân, đốt và lá. Bảo tàng sinh thái và khu bảo tồn thực vật được lập để gìn giữ các giống tre Việt Nam. Dự án nhận Giải thưởng Xích đạo năm 2010.',
+    accessHeading: 'Xác nhận giờ và vé trước khi đi',
+    access: 'Đối chiếu ngày 26/11/2026, các nguồn công khai ghi giờ và phí khác nhau. Hello Vietnam ghi 8:00–16:30 theo dữ liệu tháng 7/2026 và liệt kê giá tham khảo là miễn phí. Hãy hỏi trung tâm giờ nhận khách cuối, giờ nghỉ trưa nếu có và phí hiện hành theo ngày bạn đến. Nếu đi cùng đoàn học sinh hoặc cần lối đi phù hợp cho xe lăn, hỏi trước khu nào mở cho khách và có cần đặt lịch hay không.',
+    tripHeading: 'Ghép chuyến đi với Đại Nam',
+    trip: 'Đặt điểm đến riêng trên bản đồ bằng tên Làng tre Phú An và số 124 ĐT744. Từ Đại Nam, chọn lộ trình theo giao thông lúc đi và chừa thời gian di chuyển giữa hai cổng. Nếu chỉ có nửa ngày, chọn trước một phân khu ở Đại Nam rồi quyết định có ghé làng tre hay không dựa vào giờ nhận khách đã xác nhận.',
+    back: 'Về cẩm nang Đại Nam',
+    sourcesHeading: 'Nguồn tham khảo',
+    city: 'Hello Vietnam của TP.HCM · địa chỉ và thông tin tham khảo',
+    local: 'My Bình Dương · thông tin giờ và vé để đối chiếu',
+    award: 'Equator Initiative · hồ sơ dự án và giải thưởng',
+    homeLink: 'Ghé Làng tre Phú An gần Đại Nam',
+  },
+  en: {
+    name: 'Phu An Bamboo Village',
+    title: 'Phu An Bamboo Village near Dai Nam | Directions and visit planning',
+    description: 'Find Phu An Bamboo Village, see what to look for in the conservation area and plan a separate stop from Dai Nam.',
+    category: 'Places to visit near Dai Nam',
+    intro: 'Phu An Bamboo Village is a conservation area and eco-museum for Vietnamese bamboo. It has its own entrance on road ĐT744 and makes a separate stop for a walk after visiting Dai Nam.',
+    address: '124 ĐT744, Phu An Ward, Ho Chi Minh City',
+    mapLabel: 'Open bamboo village map',
+    routeLabel: 'Get directions from Dai Nam',
+    visitHeading: 'What to look for',
+    visit: 'Take time to walk among the outdoor bamboo collections. Where plants are labelled, compare the shape of the stems, joints and leaves. The eco-museum and botanical conservatory were created to protect Vietnamese bamboo varieties. The project received the Equator Prize in 2010.',
+    accessHeading: 'Confirm opening hours and admission',
+    access: 'Public listings gave different hours and prices when checked on 26 November 2026. Hello Vietnam lists 8:00–16:30 based on July 2026 information and gives free admission as an estimate. Ask the centre about last admission, any midday closure and current fees for your date. For a school group or a visit requiring wheelchair access, check which areas admit visitors and whether you need to arrange the visit in advance.',
+    tripHeading: 'Pair the visit with Dai Nam',
+    trip: 'Set a separate map destination using the name Phu An Bamboo Village and the street address 124 ĐT744. From Dai Nam, use current traffic to choose your route and allow time to travel between the two entrances. If you only have half a day, pick one zone at Dai Nam first and decide whether the bamboo village fits your confirmed admission window.',
+    back: 'Back to the Dai Nam visitor guide',
+    sourcesHeading: 'Sources',
+    city: 'Ho Chi Minh City’s Hello Vietnam · address and visitor information',
+    local: 'My Binh Duong · comparison listing for hours and admission',
+    award: 'Equator Initiative · project profile and prize',
+    homeLink: 'Visit Phu An Bamboo Village near Dai Nam',
+  },
+} satisfies Record<Locale, Record<string, string>>;

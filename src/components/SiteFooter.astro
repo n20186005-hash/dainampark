@@ -2,8 +2,9 @@
 import {paths,type Kind} from '../data/guide';
 interface Props {
   lang: 'vi' | 'en';
+  alternateHref?: string;
 }
-const { lang } = Astro.props;
+const { lang, alternateHref } = Astro.props;
 const isVi = lang === 'vi';
 const current=(Object.keys(paths) as Kind[]).find(k=>paths[k][lang]===Astro.url.pathname)||'home';
 
@@ -15,7 +16,7 @@ const t = {
   terms: isVi ? 'Điều khoản' : 'Terms',
   cookieSettings: isVi ? 'Cài đặt cookie' : 'Cookie settings',
   langSwitch: isVi ? 'English' : 'Tiếng Việt',
-  langHref: paths[current][isVi?'en':'vi'],
+  langHref: alternateHref ?? paths[current][isVi?'en':'vi'],
   trusted: isVi ? 'Nguồn tham khảo chính thức' : 'Official references',
   officialLabel: isVi ? 'Trang chủ Khu du lịch Đại Nam' : 'Khu du lịch Đại Nam (official)',
   tourismLabel: isVi ? 'Tổng cục Du lịch Việt Nam' : 'Vietnam National Authority of Tourism',
