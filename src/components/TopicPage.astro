@@ -78,7 +78,7 @@ const related = (topic.related || []).map(linkFor).filter((x): x is {href:string
 
   {related.length>0 && <section class="guide-section section-shell"><h2>Nội dung liên quan</h2><ul class="related-list">{related.map(r=><li><a href={r.href}>{r.label}</a></li>)}</ul></section>}
 
-  <section class="guide-section section-shell sources"><h2>{t.checked}</h2><ul>{sources.map(s=><li><a href={s.url} target="_blank" rel="noopener noreferrer">{s.vi} ↗</a></li>)}</ul></section>
+  <section class="guide-section section-shell sources"><h2>{topic.references ? "Nguồn tham khảo" : t.checked}</h2><ul>{sources.map(s=><li><a href={s.url} target="_blank" rel="noopener noreferrer">{s.vi} ↗</a></li>)}{topic.references?.map(s=><li><a href={s.url} target="_blank" rel="noopener noreferrer">{s.label} ↗</a></li>)}</ul></section>
 </main>
 <SiteFooter lang="vi"/>
 </body></html>

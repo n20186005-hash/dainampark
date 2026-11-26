@@ -30,6 +30,7 @@ export interface Topic {
   stay?: string;
   faq?: FaqItem[];
   related: string[];
+  references?: { url: string; label: string }[];
 }
 
 // Liên kết đến các trang cốt lõi hiện có (GuidePage). Trang chủ đề khác tự động ghép từ topics.
@@ -462,11 +463,11 @@ export const topics: Topic[] = [
     h1: 'Vé Đại Nam 2026 – Cẩm nang xác minh',
     description: 'Chính sách miễn phí cổng 2026 và các khoản phí riêng: cách xác minh với đơn vị vận hành trước khi thanh toán.',
     eyebrow: 'Vé & chi phí – 2026',
-    intro: 'Năm 2026 có thông tin bên thứ ba nói về miễn phí cổng và các phân khu tính phí riêng. Trang này tổng hợp cách xác minh, không tự bịa giá.',
+    intro: 'Cổng thông tin Hello Vietnam của TP.HCM ghi nhận vé vào cổng miễn phí đến hết năm 2026. Đây là thông tin tham khảo; hãy xác nhận ngày đi và hỏi riêng vé các phân khu.',
     explore: 'Thay vì chép một bảng giá có thể đã cũ, cẩm nang tập trung vào các khoản cần hỏi: cổng, vườn thú, biển nhân tạo, trò chơi và điều kiện trẻ em. Ưu tiên xác nhận với đơn vị vận hành sát ngày đi.',
     tips: 'Trước khi thanh toán, hỏi rõ đơn vị bán: ngày áp dụng, phân khu bao gồm, điều kiện trẻ em và chính sách hoàn đổi. Không chuyển bảng giá cũ sang ngày khác.',
     highlights: [
-      {title: 'Miễn phí cổng 2026', body: 'Thông tin miễn phí cổng năm 2026 chưa được đơn vị vận hành xác nhận đầy đủ; hỏi trực tiếp trước khi đi.'},
+      {title: 'Miễn phí cổng 2026', body: 'Hello Vietnam ghi hạn đến hết năm 2026 cho vé cổng. Hỏi đơn vị vận hành xem thông tin còn áp dụng vào ngày bạn đi.'},
       {title: 'Phí theo phân khu', body: 'Vườn thú, biển nhân tạo và trò chơi có thể tính riêng; xác nhận từng khoản với đơn vị bán.'},
       {title: 'Tiêu chuẩn trẻ em', body: 'Nếu có giá trẻ em, hỏi tiêu chí tuổi hoặc chiều cao và ngày áp dụng.'},
     ],
@@ -475,11 +476,14 @@ export const topics: Topic[] = [
     tickets: 'Chưa xác minh được biểu giá 2026 áp dụng cho mọi khách và mọi phân khu. Xem Vé và chi phí và hỏi đơn vị bán ngày đi. Không dùng bài bên thứ ba ngày 2021 hay 2026 làm giá cố định.',
     directions: 'Từ TP.HCM theo QL13/Đại lộ Bình Dương đến địa chỉ tham chiếu. Xem Đường đi để xác nhận cổng và bãi đỗ.',
     faq: [
-      {q: 'Năm 2026 có miễn phí cổng không?', a: 'Có thông tin bên thứ ba nói miễn phí, nhưng chưa được đơn vị vận hành xác nhận đủ; hỏi trực tiếp trước khi đi.'},
+      {q: 'Năm 2026 có miễn phí cổng không?', a: 'Cổng thông tin du lịch TP.HCM ghi vé cổng miễn phí đến hết năm 2026 ở mục giá tham khảo. Xác nhận với đơn vị vận hành trước khi đi.'},
       {q: 'Biển và vườn thú có miễn phí không?', a: 'Chưa chắc; các phân khu có thể tính riêng. Xác nhận từng khoản với đơn vị bán.'},
       {q: 'Trẻ em có giá riêng không?', a: 'Hỏi tiêu chí tuổi/chiều cao và ngày áp dụng; không áp dụng bảng giá cũ.'},
       {q: 'Mua vé ở đâu an toàn?', a: 'Qua đơn vị bán chính thức; cẩm nang không nhận thanh toán hay đặt chỗ.'},
       {q: 'Giá cũ có dùng được không?', a: 'Không. Không chuyển bảng giá cũ sang ngày khác; xác nhận giá ngày đi.'},
+    ],
+    references: [
+      {url: 'https://hello.hochiminhcity.gov.vn/vi/discover/khu-du-lich-lac-canh-dai-nam-van-hien', label: 'Hello Vietnam của TP.HCM · giá tham khảo năm 2026'},
     ],
     related: ['gia-ve-vuon-thu-dai-nam', 'gia-ve-bien-dai-nam', 'combo-ve-dai-nam', 'tickets', 'directions'],
   },
@@ -578,7 +582,7 @@ export const topics: Topic[] = [
     h1: 'Từ TP.HCM đến Đại Nam – Cẩm nang',
     description: 'Khoảng cách, lộ trình và lưu ý từ TP.HCM đến Đại Nam: đường đi, thời gian ước tính và cách xác nhận trước đi.',
     eyebrow: 'Đường đi – Từ TP.HCM',
-    intro: 'Đại Nam nằm ở phía Bắc TP.HCM, thuận tiện đi trong ngày từ trung tâm thành phố.',
+    intro: 'Đại Nam nằm ở phường Phú An, phía bắc trung tâm TP.HCM. Có thể lên kế hoạch đi trong ngày tùy giao thông và lịch đón khách.',
     explore: 'Tuyến phổ biến là theo QL13/Đại lộ Bình Dương. Thời gian lái xe thay đổi theo giờ cao điểm; không hứa một con số cố định.',
     tips: 'Chuẩn bị bản đồ, xác nhận cổng nhận khách và điểm đỗ. Kiểm tra giờ cao điểm để tránh kẹt xe.',
     highlights: [
@@ -966,7 +970,7 @@ export const topics: Topic[] = [
     h1: 'Món ngon gần Đại Nam – Cẩm nang',
     description: 'Cách tìm món ngon và ẩm thực địa phương gần Đại Nam: từ khóa tìm kiếm, chợ và quán. Hướng dẫn không bịa quán cụ thể.',
     eyebrow: 'Xung quanh – Ẩm thực',
-    intro: 'Khu vực Bình Dương quanh Đại Nam có ẩm thực miền Nam và địa phương. Trang này hướng dẫn tự khám phá thay vì đưa tên quán cố định.',
+    intro: 'Tìm món miền Nam quanh Đại Nam, phường Phú An, TP.HCM. Nếu bản đồ còn dùng tên Bình Dương cũ, đối chiếu địa chỉ quán trước khi đi.',
     explore: 'Tìm theo món (bánh canh, bún bò, hủ tiếu, gà nướng...) kết hợp tên vùng. Chợ và tuyến đường địa phương thường có quán lâu năm.',
     tips: 'Dùng bản đồ với tên món + "gần Đại Nam"; ưu tiên quán có đông khách địa phương và đánh giá nhất quán.',
     highlights: [
@@ -995,7 +999,7 @@ export const topics: Topic[] = [
     h1: 'Quán cà phê gần Đại Nam – Cẩm nang',
     description: 'Cách tìm quán cà phê gần Đại Nam: bản đồ, không gian và xác minh. Hướng dẫn không liệt kê quán cụ thể.',
     eyebrow: 'Xung quanh – Cà phê',
-    intro: 'Văn hóa cà phê Việt Nam rất phổ biến quanh Bình Dương. Trang này hướng dẫn tự tìm quán phù hợp thay vì danh sách cố định.',
+    intro: 'Tìm quán cà phê quanh Đại Nam theo khu vực phường Phú An, TP.HCM và đoạn đường của bạn.',
     explore: 'Từ cà phê vỉa hè đến không gian rộng, nhiều lựa chọn dọc QL13 và khu dân cư. Chọn theo nhu cầu nghỉ ngơi hay làm việc.',
     tips: 'Dùng bản đồ tìm "cà phê gần Đại Nam"; xem ảnh không gian, giờ và đánh giá. Xác nhận trước khi đến.',
     highlights: [
@@ -1035,7 +1039,7 @@ export const topics: Topic[] = [
     about: 'Hướng dẫn ăn uống nội khu, không xác nhận quán cụ thể hay giá cố định.',
     basic: 'Địa điểm: trong Khu du lịch Đại Nam, '+ADDRESS+'.',
     directions: 'Xem Đường đi để xác nhận cổng và bãi đỗ.',
-    notes: 'Giá nội khu thường cao hơn ngoài; mang nước và so sánh. Xác nhận giờ phục vụ.',
+    notes: 'Xác nhận giờ phục vụ và xem giá tại chỗ trước khi gọi món.',
     faq: [
       {q: 'Trong Đại Nam có ăn được không?', a: 'Có khu vực phục vụ; hỏi bản đồ tại cổng vị trí và giờ.'},
       {q: 'Giá có đắt không?', a: 'Nội khu thường cao hơn; kiểm tra thực đơn trước.'},
@@ -1053,8 +1057,8 @@ export const topics: Topic[] = [
     h1: 'Khách sạn gần Đại Nam – Cẩm nang',
     description: 'Cách tìm khách sạn gần Đại Nam: vùng lưu trú, so sánh và xác minh. Hướng dẫn không liệt kê khách sạn cụ thể.',
     eyebrow: 'Xung quanh – Lưu trú',
-    intro: 'Nếu ở lại qua đêm, vùng quanh Đại Nam và Bình Dương có nhiều lựa chọn lưu trú. Trang này hướng dẫn tự tìm thay vì danh sách cố định.',
-    explore: 'Chọn theo khoảng cách đến khu, giá và tiện nghi. Thành phố lân cận có nhiều khách sạn hơn nếu muốn đa dạng.',
+    intro: 'Nếu ở lại qua đêm, tìm chỗ ở quanh Đại Nam, phường Phú An, TP.HCM, rồi so sánh đường đến cổng đón khách.',
+    explore: 'Chọn theo khoảng cách đến cổng, giá và tiện nghi. Mở rộng tìm kiếm sang các phường lân cận và kiểm tra thời gian đi thực tế.',
     tips: 'Dùng bản đồ lọc khách sạn theo khoảng cách và đánh giá. Xác nhận giá, hủy và chỗ đỗ trước khi đặt.',
     highlights: [
       {title: 'Vùng lưu trú', body: 'Quanh Đại Nam hoặc thành phố lân cận; cân nhắc khoảng cách và tiện nghi.'},
@@ -1111,7 +1115,7 @@ export const topics: Topic[] = [
     h1: 'Địa điểm du lịch gần Đại Nam – Tổng quan',
     description: 'Các loại hình du lịch quanh Đại Nam: văn hóa, thiên nhiên, nghỉ dưỡng và cách lập lộ trình. Hướng dẫn không bịa điểm cụ thể.',
     eyebrow: 'Xung quanh – Tổng quan',
-    intro: 'Bình Dương và vùng lân cận có nhiều loại hình du lịch bên cạnh Đại Nam. Trang này giúp hình dung để tự lập lộ trình.',
+    intro: 'Từ Đại Nam ở phường Phú An, TP.HCM, có thể chọn thêm điểm dừng ở khu vực Bình Dương trước đây. Tra địa chỉ hiện hành của từng điểm khi lập lộ trình.',
     explore: 'Có thể kết hợp Đại Nam với bảo tàng, chùa, công viên hoặc làng nghề tùy sở thích. Tập trung vào loại hình phù hợp.',
     tips: 'Xác định loại hình (văn hóa, thiên nhiên, ẩm thực) rồi tìm điểm cụ thể trên bản đồ. Xác minh giờ và khoảng cách.',
     highlights: [
@@ -1120,7 +1124,7 @@ export const topics: Topic[] = [
       {title: 'Ẩm thực', body: 'Kết hợp điểm ăn uống địa phương vào ngày.'},
     ],
     about: 'Tổng quan loại hình, không xác nhận danh sách điểm cụ thể.',
-    basic: 'Vùng tham chiếu: Bình Dương và lân cận, quanh '+ADDRESS+'.',
+    basic: 'Điểm xuất phát: Khu du lịch Đại Nam, '+ADDRESS+'.',
     directions: 'Xem Đường đi để ghép các điểm vào lộ trình.',
     notes: 'Khoảng cách và giờ thay đổi; lập lộ trình linh hoạt và xác minh từng điểm.',
     faq: [
@@ -1138,26 +1142,30 @@ export const topics: Topic[] = [
     slug: 'dai-nam-thu-dau-mot',
     title: 'Đại Nam & Thủ Dầu Một – Lộ trình kết hợp',
     h1: 'Đại Nam & Thủ Dầu Một – Cẩm nang',
-    description: 'Kết hợp Đại Nam với Thủ Dầu Một: lộ trình, khoảng cách và điểm dừng. Hướng dẫn không bịa điểm cụ thể.',
+    description: 'Phân biệt khu vực thành phố Thủ Dầu Một cũ, phường Thủ Dầu Một hiện nay và địa chỉ Đại Nam ở phường Phú An, TP.HCM.',
     eyebrow: 'Xung quanh – Thủ Dầu Một',
-    intro: 'Thủ Dầu Một là thành phố lân cận Đại Nam, thuận tiện ghép thành ngày hoặc hai ngày.',
-    explore: 'Có thể chơi Đại Nam buổi sáng, chiều ghé Thủ Dầu Một hoặc ngược lại. Tập trung vào loại hình phù hợp.',
-    tips: 'Xác định điểm ở Thủ Dầu Một theo sở thích (văn hóa, ẩm thực), rồi ghép lộ trình. Kiểm tra khoảng cách và giờ.',
+    intro: 'Thủ Dầu Một từng là một thành phố thuộc tỉnh Bình Dương. Khu vực đô thị cũ nay thuộc các phường Thủ Dầu Một, Phú Lợi, Chánh Hiệp, Bình Dương và Phú An của TP.HCM. Khu du lịch Đại Nam nằm ở phường Phú An.',
+    explore: 'Có thể ghé Đại Nam và một điểm ở phường Thủ Dầu Một trong cùng ngày nếu giờ mở cửa và thời gian di chuyển phù hợp.',
+    tips: 'Chọn điểm dừng theo sở thích rồi kiểm tra địa chỉ theo tên phường hiện nay. Khi tra bản đồ, nhập tên địa điểm và phường để phân biệt với tên thành phố cũ.',
     highlights: [
-      {title: 'Khoảng cách', body: 'Thủ Dầu Một gần Đại Nam; xác nhận lộ trình trên bản đồ.'},
-      {title: 'Chia ngày', body: 'Đại Nam nửa ngày + Thủ Dầu Một nửa ngày, hoặc nghỉ đêm.'},
+      {title: 'Hai phường hiện nay', body: 'Đại Nam thuộc phường Phú An. Phường Thủ Dầu Một là một phường khác của TP.HCM, nằm trong khu vực thành phố cũ.'},
+      {title: 'Chia ngày', body: 'Dành một buổi cho Đại Nam và chọn thêm một điểm dừng nếu còn thời gian.'},
       {title: 'Lộ trình', body: 'Ghép theo loại hình và tránh giờ cao điểm.'},
     ],
-    about: 'Hướng dẫn kết hợp hai địa bàn, không xác nhận điểm cụ thể.',
-    basic: 'Vùng: Đại Nam ('+ADDRESS+') và Thủ Dầu Một, Bình Dương.',
-    directions: 'Xem Đường đi để xác nhận lộ trình giữa hai nơi.',
+    about: 'Phạm vi đô thị Thủ Dầu Một cũ rộng hơn địa giới phường Thủ Dầu Một hiện nay.',
+    basic: 'Địa chỉ Đại Nam: '+ADDRESS+'.',
+    directions: 'Lấy cổng đón khách Đại Nam làm điểm đi hoặc đến, rồi chọn đúng địa chỉ của điểm dừng tiếp theo trên bản đồ.',
     notes: 'Giờ cao điểm QL13 dễ kẹt; kiểm tra giao thông. Xác minh từng điểm trước.',
     faq: [
-      {q: 'Thủ Dầu Một có xa Đại Nam?', a: 'Gần; xác nhận lộ trình trên bản đồ.'},
-      {q: 'Đi được trong ngày không?', a: 'Được; chia nửa ngày mỗi nơi hoặc nghỉ đêm.'},
+      {q: 'Đại Nam có nằm ở phường Thủ Dầu Một không?', a: 'Đại Nam thuộc phường Phú An, TP.HCM. Phường Thủ Dầu Một cũng thuộc TP.HCM và là một phần của khu vực thành phố Thủ Dầu Một cũ.'},
+      {q: 'Có thể ghép hai điểm trong ngày không?', a: 'Tùy địa chỉ điểm thứ hai, giờ đón khách và giao thông. Tra lộ trình từ đúng cổng Đại Nam trước khi chốt kế hoạch.'},
       {q: 'Nên bắt đầu từ đâu?', a: 'Tùy giờ và sở thích; Đại Nam sáng mát thường thuận.'},
       {q: 'Có gì ở Thủ Dầu Một?', a: 'Loại hình văn hóa, ẩm thực; tìm theo sở thích.'},
       {q: 'Đỗ xe thế nào?', a: 'Xem Bãi đỗ xe Đại Nam và hỏi điểm Thủ Dầu Một.'},
+    ],
+    references: [
+      {url: 'https://congbao.hochiminhcity.gov.vn/DKC.MFiles.CB/VanBan/File/50267?cbid=50314&ngaybanhanh=19-10-2026&sovanban=81%2F2026%2FQ%C4%90-UBND', label: 'Công báo TP.HCM · Phụ lục XXII về khu vực thành phố Thủ Dầu Một cũ'},
+      {url: 'https://hello.hochiminhcity.gov.vn/vi/discover/khu-du-lich-lac-canh-dai-nam-van-hien', label: 'Hello Vietnam của TP.HCM · địa chỉ Khu du lịch Đại Nam'},
     ],
     related: ['dia-diem-du-lich-gan-dai-nam', 'dai-nam-diem-tham-quan-van-hoa', 'directions', 'ban-do-khu-du-lich-dai-nam'],
   },
@@ -1169,7 +1177,7 @@ export const topics: Topic[] = [
     h1: 'Điểm tham quan văn hóa gần Đại Nam – Cẩm nang',
     description: 'Các loại hình văn hóa lịch sử quanh Đại Nam và cách tìm, xác minh. Hướng dẫn không bịa điểm cụ thể.',
     eyebrow: 'Xung quanh – Văn hóa',
-    intro: 'Bên cạnh Đại Nam, vùng Bình Dương có chùa, bảo tàng và di tích lịch sử. Trang này hướng dẫn tự tìm.',
+    intro: 'Quanh Đại Nam có thể tìm chùa, bảo tàng và di tích trong khu vực Bình Dương trước đây, nay thuộc TP.HCM. Kiểm tra tên phường hiện hành của từng điểm trước khi đi.',
     explore: 'Phù hợp người thích tìm hiểu lịch sử, tôn giáo và làng nghề. Kết hợp nhẹ nhàng với ngày Đại Nam.',
     tips: 'Tìm theo từ khóa "chùa", "bảo tàng", "di tích" + vùng Bình Dương. Xác minh giờ và quy tắc trang phục.',
     highlights: [
@@ -1178,7 +1186,7 @@ export const topics: Topic[] = [
       {title: 'Làng nghề', body: 'Một số làng nghề truyền thống; hỏi trước khi đến.'},
     ],
     about: 'Hướng dẫn loại hình văn hóa, không xác nhận điểm cụ thể.',
-    basic: 'Vùng: Bình Dương và lân cận, quanh '+ADDRESS+'.',
+    basic: 'Điểm xuất phát: Khu du lịch Đại Nam, '+ADDRESS+'.',
     directions: 'Xem Đường đi để ghép điểm văn hóa vào lộ trình.',
     notes: 'Tôn trọng không gian tôn giáo; kiểm tra giờ và ngày lễ đóng/mở.',
     faq: [
